@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "##",
+        "##"
+    ],
+    "key": {
+        "#": "#dmtr:leather_items"
+    },
+    "result": {
+        "id": "minecraft:leather",
+        "count": 1
+    }
+}

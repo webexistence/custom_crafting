@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dropper",
+              "minecraft:dispenser",
+              "minecraft:bow"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "dmtr:dropper_to_dispenser"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:black_dye",
+    "minecraft:black_dye",
+    "minecraft:black_dye",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "minecraft:ink_sac"
+  }
+}

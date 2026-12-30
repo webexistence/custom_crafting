@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#dmtr:glow_ink_ingredients",
+    "#dmtr:glow_ink_ingredients",
+    "#dmtr:glow_ink_ingredients",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "minecraft:glow_ink_sac"
+  }
+}

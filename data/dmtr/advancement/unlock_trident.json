@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:prismarine_shard",
+              "minecraft:heart_of_the_sea",
+              "minecraft:prismarine_crystals"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "dmtr:trident"
+    ]
+  }
+}

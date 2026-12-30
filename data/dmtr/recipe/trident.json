@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        " H ",
+        " P "
+    ],
+    "key": {
+        "#": "minecraft:prismarine_shard",
+        "H": "minecraft:heart_of_the_sea",
+        "P": "minecraft:prismarine_crystals"
+    },
+    "result": {
+        "id": "minecraft:trident",
+        "count": 1
+    }
+}

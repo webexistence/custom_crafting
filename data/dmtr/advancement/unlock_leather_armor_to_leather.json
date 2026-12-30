@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:leather",
+              "minecraft:rabbit_hide"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "dmtr:leather_armor_to_leather",
+      "dmtr:leather_armor_to_rabbit_hide",
+      "dmtr:leather_saddle_to_leather"
+    ]
+  }
+}
